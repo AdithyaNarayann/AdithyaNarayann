@@ -27,7 +27,17 @@ A from-scratch Tabular Q-Learning system that makes an AI agent's learning proce
 `Python` `NumPy` `FastAPI` `WebSockets` `React 18` `TypeScript` `Tailwind CSS` `Q-Learning` `BFS`
 
 </td></tr>
-  
+
+<tr><td>
+
+**[FirstGear.](https://github.com/AdithyaNarayann/FirstGear)**
+
+A complete Driving School Management System designed around real-world workflows. Brings student management, instructor and vehicle allocation, lesson scheduling, bookings, and payments together in one platform. Built with a carefully structured backend, reliable data handling, and role-based access to keep every operation consistent and connected.
+
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `React` `TypeScript`
+
+</td></tr>
+
 <tr><td>
   
 **[Peitho](https://github.com/AdithyaNarayann/Peitho)**
